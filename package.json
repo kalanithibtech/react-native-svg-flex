@@ -1,7 +1,15 @@
 {
   "name": "react-native-svg-flex",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Render remote and local SVGs in React Native with configurable size and fill color.",
+  "keywords": [
+    "react-native",
+    "svg",
+    "react-native-svg",
+    "remote-svg",
+    "local-svg",
+    "svg-tint"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
